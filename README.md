@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/benjamin-gottrant/"><img src="https://img.shields.io/badge/LinkedIn-benjamin--gottrant-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/benjamin-gottrant/"><img src="https://img.shields.io/badge/LinkedIn-benjamin--gottrant-4F8A63?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:benjamin.gottrant@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-2F5D46?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Lyon%2C%20France-2B2D26?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Lyon, France" />
 </p>
