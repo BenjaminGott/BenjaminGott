@@ -23,7 +23,7 @@ I'm a **data scientist in training** who likes to take data all the way: collect
 
 - 🎓 Engineering student in **Data Science, specialised in Machine Learning** at **Ynov Lyon** (RNCP level 7)
 - 🏭 **Apprentice data developer at INNODURA**: industrial IoT data pipelines and LLM integration
-- 🧠 Most at home with **Python, SQL and the ML stack**: Pandas, scikit-learn, XGBoost, TensorFlow, PyTorch
+- 🧠 Most at home with **Python, SQL and the ML stack**, and also writing **C++ and Rust**: Pandas, scikit-learn, XGBoost, TensorFlow, PyTorch
 - 🌱 Currently going deeper into **LLMs, RAG, MLOps and reinforcement learning**
 
 > [!TIP]
@@ -38,7 +38,7 @@ I'm a **data scientist in training** who likes to take data all the way: collect
 | :---: | --- | --- |
 | 🧠 | **Machine learning** | Feature engineering, supervised and multiclass models, evaluation and tuning with scikit-learn and XGBoost |
 | 🤖 | **Deep learning & RL** | Neural networks with TensorFlow and PyTorch, reinforcement learning agents trained in custom environments, computer vision with OpenCV |
-| 💬 | **LLMs & generative AI** | Local LLMs with Ollama, LLM integration into industrial software, AI assistants wired to databases, RAG |
+| 💬 | **LLMs & generative AI** | LLM fine-tuning with Unsloth, local LLMs with Ollama, LLM integration into industrial software, AI assistants wired to databases, RAG |
 | 🔧 | **Data engineering** | IoT ingestion over MQTT, PostgreSQL storage and preprocessing, ETL pipelines (Azure Data Factory, SSIS), n8n automation |
 | 📊 | **Analytics & data viz** | Exploratory analysis with Pandas and R, dashboards in Power BI and Grafana, Matplotlib, Seaborn, ggplot2 |
 
@@ -49,7 +49,7 @@ I'm a **data scientist in training** who likes to take data all the way: collect
 **Data science and machine learning**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,r,sklearn,tensorflow,pytorch,opencv,anaconda&perline=12" alt="Python, R, scikit-learn, TensorFlow, PyTorch, OpenCV, Anaconda" />
+  <img src="https://skillicons.dev/icons?i=py,r,cpp,rust,sklearn,tensorflow,pytorch,opencv,anaconda&perline=12" alt="Python, R, C++, Rust, scikit-learn, TensorFlow, PyTorch, OpenCV, Anaconda" />
   <br />
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
@@ -64,6 +64,7 @@ I'm a **data scientist in training** who likes to take data all the way: collect
 
 <p align="left">
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Unsloth-fine--tuning-1F8A70?style=flat-square" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-5B3FD6?style=flat-square" />
   <img src="https://img.shields.io/badge/Reinforcement%20Learning-0A8A9E?style=flat-square" />
