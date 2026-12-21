@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5b3fd6,100:0a8a9e&height=200&section=header&text=Benjamin%20Gottrant&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Scientist%20%C2%B7%20AI%20%26%20Data%20Engineering&descSize=18&descAlignY=56&animation=fadeIn" alt="Benjamin Gottrant, Data Scientist" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5b3fd6,100:0a8a9e&height=200&section=header&text=Benjamin%20Gottrant&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Scientist%20%C2%B7%20Machine%20Learning%20%C2%B7%20Data%20Engineering&descSize=18&descAlignY=56&animation=fadeIn" alt="Benjamin Gottrant, Data Scientist" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/BenjaminGott">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=900&color=5B3FD6&center=true&vCenter=true&width=640&lines=Data+%26+AI+student+%40+Ynov+Lyon;Apprentice+developer+%40+INNODURA;IoT+pipelines+%C2%B7+LLMs+%C2%B7+Reinforcement+Learning;Open+to+a+Data%2FAI+apprenticeship+%E2%80%94+Oct.+2026" alt="Data & AI student @ Ynov Lyon · Apprentice developer @ INNODURA" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=900&color=5B3FD6&center=true&vCenter=true&width=640&lines=Data+and+AI+student+%40+Ynov+Lyon;Apprentice+developer+%40+INNODURA;IoT+pipelines+%C2%B7+LLMs+%C2%B7+Reinforcement+Learning;Open+to+a+Data%2FAI+apprenticeship+%E2%80%94+Oct.+2026" alt="Data & AI student @ Ynov Lyon · Apprentice developer @ INNODURA" />
   </a>
 </p>
 
