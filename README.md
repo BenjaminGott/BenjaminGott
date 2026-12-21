@@ -1,18 +1,18 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5b3fd6,100:0a8a9e&height=200&section=header&text=Benjamin%20Gottrant&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Scientist%20%C2%B7%20Machine%20Learning%20%C2%B7%20Data%20Engineering&descSize=18&descAlignY=56&animation=fadeIn" alt="Benjamin Gottrant, Data Scientist" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2f5d46,100:6b7a4f&height=200&section=header&text=Benjamin%20Gottrant&fontSize=52&fontColor=f3f0e8&fontAlignY=36&desc=Data%20Scientist%20%C2%B7%20Machine%20Learning%20%C2%B7%20Data%20Engineering&descSize=18&descAlignY=56&animation=fadeIn" alt="Benjamin Gottrant, Data Scientist" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/BenjaminGott">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=900&color=5B3FD6&center=true&vCenter=true&width=680&lines=Data+Scientist+in+the+making;Machine+Learning+%C2%B7+Deep+Learning+%C2%B7+LLMs;From+raw+sensor+data+to+deployed+models;Apprentice+data+developer+%40+INNODURA" alt="Data Scientist in the making · Machine Learning · Deep Learning · LLMs" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=900&color=4F8A63&center=true&vCenter=true&width=680&lines=Data+Scientist+in+the+making;Machine+Learning+%C2%B7+Deep+Learning+%C2%B7+LLMs;From+raw+sensor+data+to+deployed+models;Apprentice+data+developer+%40+INNODURA" alt="Data Scientist in the making · Machine Learning · Deep Learning · LLMs" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/benjamin-gottrant/"><img src="https://img.shields.io/badge/LinkedIn-benjamin--gottrant-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:benjamin.gottrant@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-5B3FD6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Based%20in-Lyon%2C%20France-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Lyon, France" />
+  <a href="mailto:benjamin.gottrant@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-2F5D46?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Based%20in-Lyon%2C%20France-2B2D26?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Lyon, France" />
 </p>
 
 ## 👋 About me
@@ -38,7 +38,7 @@
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
       <img src="https://img.shields.io/badge/Numba-00A3E0?style=flat-square&logo=numba&logoColor=white" />
-      <img src="https://img.shields.io/badge/Reinforcement%20Learning-5B3FD6?style=flat-square" />
+      <img src="https://img.shields.io/badge/Reinforcement%20Learning-4F8A63?style=flat-square" />
     </td>
   </tr>
 </table>
@@ -92,5 +92,5 @@
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a8a9e,100:5b3fd6&height=110&section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6b7a4f,100:2f5d46&height=110&section=footer" alt="" width="100%" />
 </p>

@@ -33,9 +33,9 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
 """
 
 THEMES = {
-    "dark": {"text": "#e6edf3", "muted": "#8b949e", "accent": "#8b6cff", "accent2": "#2bb7c9",
+    "dark": {"text": "#e6edf3", "muted": "#8b949e", "accent": "#8cc49b", "accent2": "#5c7a45",
              "border": "#30363d", "bar_empty": "#21262d", "bg": "#0d1117"},
-    "light": {"text": "#1f2328", "muted": "#59636e", "accent": "#5b3fd6", "accent2": "#0a8a9e",
+    "light": {"text": "#1f2328", "muted": "#59636e", "accent": "#2f5d46", "accent2": "#8a9a5b",
               "border": "#d1d9e0", "bar_empty": "#eff2f5", "bg": "#ffffff"},
 }
 MONTHS = "JFMAMJJASOND"
