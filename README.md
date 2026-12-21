@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/BenjaminGott">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=900&color=5B3FD6&center=true&vCenter=true&width=680&lines=Data+Scientist+in+the+making;Machine+Learning+%C2%B7+Deep+Learning+%C2%B7+LLMs;From+raw+sensor+data+to+deployed+models;Open+to+a+Data%2FAI+apprenticeship+%E2%80%94+Oct.+2026" alt="Data Scientist in the making · Machine Learning · Deep Learning · LLMs" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=900&color=5B3FD6&center=true&vCenter=true&width=680&lines=Data+Scientist+in+the+making;Machine+Learning+%C2%B7+Deep+Learning+%C2%B7+LLMs;From+raw+sensor+data+to+deployed+models;Apprentice+data+developer+%40+INNODURA" alt="Data Scientist in the making · Machine Learning · Deep Learning · LLMs" />
   </a>
 </p>
 
@@ -26,9 +26,9 @@ I'm a **data scientist in training** who likes to take data all the way: collect
 - 🧠 Most at home with **Python, SQL and the ML stack**, and also writing **C++ and Rust**: Pandas, scikit-learn, XGBoost, TensorFlow, PyTorch
 - 🌱 Currently going deeper into **LLMs, RAG, MLOps and reinforcement learning**
 
-> [!TIP]
-> **I'm looking for a 2-year apprenticeship in Data Science / AI starting October 2026** (2 weeks in the company, 1 week at school), in Lyon or remote-friendly.
-> Let's talk on [LinkedIn](https://www.linkedin.com/in/benjamin-gottrant/) or by [email](mailto:benjamin.gottrant@gmail.com).
+> [!NOTE]
+> **Apprentice data developer at INNODURA until September 2028**, alongside my engineering degree at Ynov Lyon.
+> Always happy to talk data and AI: reach me on [LinkedIn](https://www.linkedin.com/in/benjamin-gottrant/) or by [email](mailto:benjamin.gottrant@gmail.com).
 
 ---
 
@@ -90,7 +90,7 @@ I'm a **data scientist in training** who likes to take data all the way: collect
 
 | When | What |
 | --- | --- |
-| 2025 → today | **Apprentice data developer**, INNODURA (Rillieux-la-Pape): IoT data pipelines, Python, AI |
+| 2025 → Sept. 2028 | **Apprentice data developer**, INNODURA (Rillieux-la-Pape): IoT data pipelines, Python, AI |
 | 2025 | **Data scientist intern**, INNODURA: integrating LLMs into LabVIEW with Python |
 | In progress | **Engineering degree in Data Science, specialised in Machine Learning** (RNCP 7), Ynov Lyon |
 | Obtained | **Bachelor in Computer Science** (RNCP 6), Ynov Lyon: OOP, data and AI fundamentals |
@@ -103,7 +103,7 @@ I'm a **data scientist in training** who likes to take data all the way: collect
 
 Étudiant ingénieur en **Data Science, spécialité Machine Learning** à Ynov Lyon et **développeur data en alternance chez INNODURA**, je travaille sur toute la chaîne de la donnée : collecte et pipelines IoT, nettoyage et analyse, modèles de machine learning et de deep learning, intégration de LLM.
 
-**Je recherche une alternance de 2 ans en Data Science / IA à partir d'octobre 2026** (rythme 2 semaines en entreprise, 1 semaine à l'école). Contactez-moi sur [LinkedIn](https://www.linkedin.com/in/benjamin-gottrant/) ou par [e-mail](mailto:benjamin.gottrant@gmail.com).
+**En alternance chez INNODURA jusqu'en septembre 2028.** Toujours partant pour échanger sur la data et l'IA : contactez-moi sur [LinkedIn](https://www.linkedin.com/in/benjamin-gottrant/) ou par [e-mail](mailto:benjamin.gottrant@gmail.com).
 
 </details>
 
