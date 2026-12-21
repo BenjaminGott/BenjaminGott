@@ -15,108 +15,57 @@
   <img src="https://img.shields.io/badge/Based%20in-Lyon%2C%20France-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Lyon, France" />
 </p>
 
----
-
 ## 👋 About me
 
-I'm a **data scientist in training** who likes to take data all the way: collect it, clean it, model it, and turn it into something people can actually use.
-
-- 🎓 Engineering student in **Data Science, specialised in Machine Learning** at **Ynov Lyon** (RNCP level 7)
-- 🏭 **Apprentice data developer at INNODURA**: industrial IoT data pipelines and LLM integration
-- 🧠 Most at home with **Python, SQL and the ML stack**, and also writing **C++ and Rust**: Pandas, scikit-learn, XGBoost, TensorFlow, PyTorch
-- 🌱 Currently going deeper into **LLMs, RAG, MLOps and reinforcement learning**
-
-> [!NOTE]
-> **Apprentice data developer at INNODURA until September 2028**, alongside my engineering degree at Ynov Lyon.
-> Always happy to talk data and AI: reach me on [LinkedIn](https://www.linkedin.com/in/benjamin-gottrant/) or by [email](mailto:benjamin.gottrant@gmail.com).
-
----
-
-## 🔬 What I work on
-
-| | Area | What it looks like |
-| :---: | --- | --- |
-| 🧠 | **Machine learning** | Feature engineering, supervised and multiclass models, evaluation and tuning with scikit-learn and XGBoost |
-| 🤖 | **Deep learning & RL** | Neural networks with TensorFlow and PyTorch, reinforcement learning agents trained in custom environments, computer vision with OpenCV |
-| 💬 | **LLMs & generative AI** | LLM fine-tuning with Unsloth, local LLMs with Ollama, LLM integration into industrial software, AI assistants wired to databases, RAG |
-| 🔧 | **Data engineering** | IoT ingestion over MQTT, PostgreSQL storage and preprocessing, ETL pipelines (Azure Data Factory, SSIS), n8n automation |
-| 📊 | **Analytics & data viz** | Exploratory analysis with Pandas and R, dashboards in Power BI and Grafana, Matplotlib, Seaborn, ggplot2 |
-
----
+- 🎓 Engineering student in **Data Science & Machine Learning** at **Ynov Lyon**
+- 🏭 **Apprentice data developer at INNODURA** until 2028: IoT data pipelines and LLM integration
+- 🧠 Machine learning, deep learning, **LLM fine-tuning (Unsloth)** and data engineering
+- 🌱 Currently going deeper into **RAG, MLOps and reinforcement learning**
 
 ## 🛠️ Tech stack
 
-**Data science and machine learning**
-
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,r,cpp,rust,sklearn,tensorflow,pytorch,opencv,anaconda&perline=12" alt="Python, R, C++, Rust, scikit-learn, TensorFlow, PyTorch, OpenCV, Anaconda" />
+  <img src="https://skillicons.dev/icons?i=py,r,cpp,rust,sklearn,tensorflow,pytorch,opencv,postgres,azure,docker,linux&perline=12" alt="Python, R, C++, Rust, scikit-learn, TensorFlow, PyTorch, OpenCV, PostgreSQL, Azure, Docker, Linux" />
   <br />
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/XGBoost-EB5B25?style=flat-square" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" />
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/ggplot2%20%C2%B7%20dplyr-276DC3?style=flat-square&logo=r&logoColor=white" />
-</p>
-
-**LLMs and AI tooling**
-
-<p align="left">
+  <img src="https://img.shields.io/badge/Unsloth-1F8A70?style=flat-square" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/Unsloth-fine--tuning-1F8A70?style=flat-square" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-5B3FD6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Reinforcement%20Learning-0A8A9E?style=flat-square" />
-</p>
-
-**Data engineering, BI and cloud**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,azure,grafana,docker,git,linux&perline=12" alt="PostgreSQL, MySQL, SQLite, Azure, Grafana, Docker, Git, Linux" />
-  <br />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=flat-square" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
   <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square" />
 </p>
-
-<sub>Also comfortable with C# and web development (React, Node.js) when a model needs an interface.</sub>
-
----
 
 ## 📈 GitHub activity
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BenjaminGott/BenjaminGott/output/stats-dark.svg" />
-    <img src="https://raw.githubusercontent.com/BenjaminGott/BenjaminGott/output/stats-light.svg" alt="GitHub contributions this year, commits, active days, streaks and activity per month" width="100%" />
+    <img src="https://raw.githubusercontent.com/BenjaminGott/BenjaminGott/output/stats-light.svg" alt="GitHub contributions in the last year, commits, pull requests, active days, longest streak and activity per month" width="100%" />
   </picture>
 </p>
 
-<p align="center"><sub>Updated every day by a GitHub Action in this repository.</sub></p>
-
----
-
-## 🧭 Journey
+<details>
+<summary>🧭 <b>Journey and certifications</b></summary>
+<br />
 
 | When | What |
 | --- | --- |
-| 2025 → Sept. 2028 | **Apprentice data developer**, INNODURA (Rillieux-la-Pape): IoT data pipelines, Python, AI |
+| 2025 → Sept. 2028 | **Apprentice data developer**, INNODURA (Rillieux-la-Pape) |
 | 2025 | **Data scientist intern**, INNODURA: integrating LLMs into LabVIEW with Python |
 | In progress | **Engineering degree in Data Science, specialised in Machine Learning** (RNCP 7), Ynov Lyon |
-| Obtained | **Bachelor in Computer Science** (RNCP 6), Ynov Lyon: OOP, data and AI fundamentals |
+| Obtained | **Bachelor in Computer Science** (RNCP 6), Ynov Lyon |
 
-**📜 Certifications**: Microsoft ETL solutions, Azure Data Factory and SSIS (LinkedIn Learning, 2025) · R essentials (LinkedIn Learning, 2025)
+**Certifications**: Microsoft ETL solutions, Azure Data Factory and SSIS · R essentials (LinkedIn Learning, 2025)
+
+</details>
 
 <details>
 <summary>🇫🇷 <b>En bref, en français</b></summary>
 <br />
 
-Étudiant ingénieur en **Data Science, spécialité Machine Learning** à Ynov Lyon et **développeur data en alternance chez INNODURA**, je travaille sur toute la chaîne de la donnée : collecte et pipelines IoT, nettoyage et analyse, modèles de machine learning et de deep learning, intégration de LLM.
-
-**En alternance chez INNODURA jusqu'en septembre 2028.** Toujours partant pour échanger sur la data et l'IA : contactez-moi sur [LinkedIn](https://www.linkedin.com/in/benjamin-gottrant/) ou par [e-mail](mailto:benjamin.gottrant@gmail.com).
+Étudiant ingénieur en **Data Science & Machine Learning** à Ynov Lyon et **développeur data en alternance chez INNODURA jusqu'en 2028** : pipelines de données IoT, machine learning, deep learning et intégration de LLM. Contactez-moi sur [LinkedIn](https://www.linkedin.com/in/benjamin-gottrant/) ou par [e-mail](mailto:benjamin.gottrant@gmail.com).
 
 </details>
 
