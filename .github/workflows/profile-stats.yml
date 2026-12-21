@@ -33,14 +33,6 @@ jobs:
           GH_LOGIN: ${{ github.repository_owner }}
         run: python .github/scripts/stats.py dist
 
-      - name: Generate contribution snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake-light.svg?color_snake=#5b3fd6&color_dots=#ebedf0,#d6ccff,#a58cff,#7a5af5,#5b3fd6
-            dist/snake-dark.svg?palette=github-dark&color_snake=#2bb7c9&color_dots=#161b22,#2e2366,#4a36a8,#6d4af0,#8b6cff
-
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:

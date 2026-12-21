@@ -1,6 +1,7 @@
 """Generate the GitHub activity card shown in the profile README.
 
-Queries the GitHub GraphQL API for the current calendar year and writes
+Queries the GitHub GraphQL API for the last 12 months, the same window as
+the contribution graph on the profile page, and writes
 stats-dark.svg and stats-light.svg into the output directory.
 """
 
@@ -40,11 +41,12 @@ THEMES = {
 MONTHS = "JFMAMJJASOND"
 
 
-def fetch(year: int) -> dict:
+def fetch(today: dt.date) -> dict:
+    start = today - dt.timedelta(days=364)
     variables = {
         "login": LOGIN,
-        "from": f"{year}-01-01T00:00:00Z",
-        "to": f"{year}-12-31T23:59:59Z",
+        "from": f"{start.isoformat()}T00:00:00Z",
+        "to": f"{today.isoformat()}T23:59:59Z",
     }
     req = urllib.request.Request(
         "https://api.github.com/graphql",
@@ -65,11 +67,16 @@ def summarise(user: dict, today: dt.date) -> dict:
         for w in coll["contributionCalendar"]["weeks"]
         for d in w["contributionDays"]
     ]
-    days = [(d, c) for d, c in days if d.year == today.year and d <= today]
+    start = today - dt.timedelta(days=364)
+    days = [(d, c) for d, c in days if start <= d <= today]
 
+    # 12 buckets, oldest month first, ending with the current month.
+    months = [((today.month - 12 + i) % 12) + 1 for i in range(12)]
     monthly = [0] * 12
     for d, c in days:
-        monthly[d.month - 1] += c
+        age = (today.year - d.year) * 12 + today.month - d.month
+        if age < 12:
+            monthly[11 - age] += c
 
     longest = run = 0
     for _, c in days:
@@ -85,7 +92,7 @@ def summarise(user: dict, today: dt.date) -> dict:
 
     best_day, best_count = max(days, key=lambda x: x[1]) if days else (today, 0)
     return {
-        "year": today.year,
+        "months": months,
         "total": coll["contributionCalendar"]["totalContributions"],
         "commits": coll["totalCommitContributions"] + coll["restrictedContributionsCount"],
         "prs": coll["totalPullRequestContributions"],
@@ -126,13 +133,13 @@ def render(s: dict, t: dict) -> str:
         bars += (
             f'<rect x="{x}" y="{chart_y + chart_h - bh}" width="{bar_w}" height="{bh}" rx="4" fill="{fill}">'
             f'<title>{c} contributions</title></rect>'
-            f'<text x="{x + bar_w / 2}" y="{chart_y + chart_h + 18}" class="m" text-anchor="middle">{MONTHS[i]}</text>'
+            f'<text x="{x + bar_w / 2}" y="{chart_y + chart_h + 18}" class="m" text-anchor="middle">{MONTHS[s["months"][i] - 1]}</text>'
         )
         if c:
             bars += f'<text x="{x + bar_w / 2}" y="{chart_y + chart_h - bh - 5}" class="c" text-anchor="middle">{c}</text>'
 
     best = f"Best day: {s['best_day'].strftime('%b %d')} ({s['best_count']})"
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{s['total']} GitHub contributions in {s['year']}">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{s['total']} GitHub contributions in the last year">
 <defs><linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="{t['accent2']}"/><stop offset="1" stop-color="{t['accent']}"/></linearGradient></defs>
 <style>
 text {{ font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; }}
@@ -149,10 +156,10 @@ text {{ font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; }}
 <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="12" fill="{t['bg']}" stroke="{t['border']}"/>
 <g class="fade">
 <text x="24" y="66" class="big">{s['total']}</text>
-<text x="24" y="90" class="sub">contributions in {s['year']}</text>
+<text x="24" y="90" class="sub">contributions in the last year</text>
 {tile_svg}
 <line x1="300" y1="24" x2="300" y2="{h - 24}" stroke="{t['border']}"/>
-<text x="{chart_x}" y="32" class="h">Activity per month, {s['year']}</text>
+<text x="{chart_x}" y="32" class="h">Activity per month, last 12 months</text>
 <text x="{w - 24}" y="32" class="f" text-anchor="end">{best}</text>
 {bars}
 </g>
@@ -167,7 +174,7 @@ def main() -> None:
     if os.environ.get("STATS_FIXTURE"):
         user = json.loads(Path(os.environ["STATS_FIXTURE"]).read_text())
     else:
-        user = fetch(today.year)
+        user = fetch(today)
     stats = summarise(user, today)
     for name, theme in THEMES.items():
         (out / f"stats-{name}.svg").write_text(render(stats, theme), encoding="utf-8")
