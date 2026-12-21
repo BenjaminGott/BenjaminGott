@@ -22,6 +22,27 @@
 - 🧠 Machine learning, deep learning, **LLM fine-tuning (Unsloth)** and data engineering
 - 🌱 Currently going deeper into **RAG, MLOps and reinforcement learning**
 
+## 📌 Featured projects
+
+<table>
+  <tr>
+    <td width="210" valign="middle">
+      <a href="https://github.com/BenjaminGott/2048-AI"><img src="https://raw.githubusercontent.com/BenjaminGott/2048-AI/master/docs/demo.gif" width="200" alt="The AI playing 2048 up to the 16384 tile" /></a>
+    </td>
+    <td valign="middle">
+      <h3><a href="https://github.com/BenjaminGott/2048-AI">🎮 2048-AI</a></h3>
+      An agent that taught itself 2048 through <b>reinforcement learning</b> (TD learning on an n-tuple network, expectimax search), trained on 500k self-play games in ~35 min on a CPU.
+      <br /><br />
+      <b>Reaches 2048 in 100% of games, 8192 in 94%</b>, best game 224,852 points.
+      <br /><br />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+      <img src="https://img.shields.io/badge/Numba-00A3E0?style=flat-square&logo=numba&logoColor=white" />
+      <img src="https://img.shields.io/badge/Reinforcement%20Learning-5B3FD6?style=flat-square" />
+    </td>
+  </tr>
+</table>
+
 ## 🛠️ Tech stack
 
 <p align="left">
