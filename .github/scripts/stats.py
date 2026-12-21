@@ -1,0 +1,178 @@
+"""Generate the GitHub activity card shown in the profile README.
+
+Queries the GitHub GraphQL API for the current calendar year and writes
+stats-dark.svg and stats-light.svg into the output directory.
+"""
+
+import datetime as dt
+import json
+import os
+import sys
+import urllib.request
+from pathlib import Path
+
+LOGIN = os.environ.get("GH_LOGIN", "BenjaminGott")
+QUERY = """
+query($login: String!, $from: DateTime!, $to: DateTime!) {
+  user(login: $login) {
+    repositories(ownerAffiliations: OWNER, privacy: PUBLIC) { totalCount }
+    contributionsCollection(from: $from, to: $to) {
+      totalCommitContributions
+      totalPullRequestContributions
+      totalIssueContributions
+      totalRepositoryContributions
+      restrictedContributionsCount
+      contributionCalendar {
+        totalContributions
+        weeks { contributionDays { contributionCount date } }
+      }
+    }
+  }
+}
+"""
+
+THEMES = {
+    "dark": {"text": "#e6edf3", "muted": "#8b949e", "accent": "#8b6cff", "accent2": "#2bb7c9",
+             "border": "#30363d", "bar_empty": "#21262d", "bg": "#0d1117"},
+    "light": {"text": "#1f2328", "muted": "#59636e", "accent": "#5b3fd6", "accent2": "#0a8a9e",
+              "border": "#d1d9e0", "bar_empty": "#eff2f5", "bg": "#ffffff"},
+}
+MONTHS = "JFMAMJJASOND"
+
+
+def fetch(year: int) -> dict:
+    variables = {
+        "login": LOGIN,
+        "from": f"{year}-01-01T00:00:00Z",
+        "to": f"{year}-12-31T23:59:59Z",
+    }
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=json.dumps({"query": QUERY, "variables": variables}).encode(),
+        headers={"Authorization": f"bearer {os.environ['GITHUB_TOKEN']}", "Content-Type": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        payload = json.load(resp)
+    if "errors" in payload:
+        sys.exit(f"GraphQL error: {payload['errors']}")
+    return payload["data"]["user"]
+
+
+def summarise(user: dict, today: dt.date) -> dict:
+    coll = user["contributionsCollection"]
+    days = [
+        (dt.date.fromisoformat(d["date"]), d["contributionCount"])
+        for w in coll["contributionCalendar"]["weeks"]
+        for d in w["contributionDays"]
+    ]
+    days = [(d, c) for d, c in days if d.year == today.year and d <= today]
+
+    monthly = [0] * 12
+    for d, c in days:
+        monthly[d.month - 1] += c
+
+    longest = run = 0
+    for _, c in days:
+        run = run + 1 if c else 0
+        longest = max(longest, run)
+
+    current = 0
+    for i, (d, c) in enumerate(reversed(days)):
+        if c:
+            current += 1
+        elif i > 0:  # an empty today does not break the streak yet
+            break
+
+    best_day, best_count = max(days, key=lambda x: x[1]) if days else (today, 0)
+    return {
+        "year": today.year,
+        "total": coll["contributionCalendar"]["totalContributions"],
+        "commits": coll["totalCommitContributions"] + coll["restrictedContributionsCount"],
+        "prs": coll["totalPullRequestContributions"],
+        "active_days": sum(1 for _, c in days if c),
+        "longest": longest,
+        "current": current,
+        "best_day": best_day,
+        "best_count": best_count,
+        "monthly": monthly,
+        "public_repos": user["repositories"]["totalCount"],
+    }
+
+
+def render(s: dict, t: dict) -> str:
+    w, h = 820, 210
+    tiles = [
+        (f"{s['commits']}", "commits"),
+        (f"{s['active_days']}", "active days"),
+        (f"{s['longest']} d", "longest streak"),
+        (f"{s['current']} d", "current streak"),
+    ]
+    tile_svg = ""
+    for i, (value, label) in enumerate(tiles):
+        x = 24 + (i % 2) * 130
+        y = 118 + (i // 2) * 44
+        tile_svg += (
+            f'<text x="{x}" y="{y}" class="v">{value}</text>'
+            f'<text x="{x}" y="{y + 16}" class="l">{label}</text>'
+        )
+
+    peak = max(s["monthly"]) or 1
+    chart_x, chart_y, chart_h, bar_w, gap = 330, 46, 118, 30, 9
+    bars = ""
+    for i, c in enumerate(s["monthly"]):
+        x = chart_x + i * (bar_w + gap)
+        bh = max(3, round(chart_h * c / peak)) if c else 3
+        fill = "url(#g)" if c else t["bar_empty"]
+        bars += (
+            f'<rect x="{x}" y="{chart_y + chart_h - bh}" width="{bar_w}" height="{bh}" rx="4" fill="{fill}">'
+            f'<title>{c} contributions</title></rect>'
+            f'<text x="{x + bar_w / 2}" y="{chart_y + chart_h + 18}" class="m" text-anchor="middle">{MONTHS[i]}</text>'
+        )
+        if c:
+            bars += f'<text x="{x + bar_w / 2}" y="{chart_y + chart_h - bh - 5}" class="c" text-anchor="middle">{c}</text>'
+
+    best = f"Best day: {s['best_day'].strftime('%b %d')} ({s['best_count']})"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{s['total']} GitHub contributions in {s['year']}">
+<defs><linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="{t['accent2']}"/><stop offset="1" stop-color="{t['accent']}"/></linearGradient></defs>
+<style>
+text {{ font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; }}
+.big {{ font-size: 46px; font-weight: 700; fill: {t['accent']}; }}
+.sub {{ font-size: 14px; fill: {t['text']}; font-weight: 600; }}
+.v {{ font-size: 20px; font-weight: 700; fill: {t['text']}; }}
+.l, .m {{ font-size: 12px; fill: {t['muted']}; }}
+.c {{ font-size: 10px; fill: {t['muted']}; }}
+.h {{ font-size: 13px; font-weight: 600; fill: {t['text']}; }}
+.f {{ font-size: 11px; fill: {t['muted']}; }}
+.fade {{ opacity: 0; animation: in .6s ease forwards; }}
+@keyframes in {{ to {{ opacity: 1; }} }}
+</style>
+<rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="12" fill="{t['bg']}" stroke="{t['border']}"/>
+<g class="fade">
+<text x="24" y="66" class="big">{s['total']}</text>
+<text x="24" y="90" class="sub">contributions in {s['year']}</text>
+{tile_svg}
+<line x1="300" y1="24" x2="300" y2="{h - 24}" stroke="{t['border']}"/>
+<text x="{chart_x}" y="32" class="h">Activity per month, {s['year']}</text>
+<text x="{w - 24}" y="32" class="f" text-anchor="end">{best}</text>
+{bars}
+</g>
+</svg>
+"""
+
+
+def main() -> None:
+    out = Path(sys.argv[1] if len(sys.argv) > 1 else "dist")
+    out.mkdir(parents=True, exist_ok=True)
+    today = dt.datetime.now(dt.timezone.utc).date()
+    if os.environ.get("STATS_FIXTURE"):
+        user = json.loads(Path(os.environ["STATS_FIXTURE"]).read_text())
+    else:
+        user = fetch(today.year)
+    stats = summarise(user, today)
+    for name, theme in THEMES.items():
+        (out / f"stats-{name}.svg").write_text(render(stats, theme), encoding="utf-8")
+    print(json.dumps({k: v for k, v in stats.items() if k != "best_day"}))
+
+
+if __name__ == "__main__":
+    main()

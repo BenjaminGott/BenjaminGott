@@ -86,6 +86,26 @@ I'm a **data scientist in training** who likes to take data all the way: collect
 
 ---
 
+## 📈 GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BenjaminGott/BenjaminGott/output/stats-dark.svg" />
+    <img src="https://raw.githubusercontent.com/BenjaminGott/BenjaminGott/output/stats-light.svg" alt="GitHub contributions this year, commits, active days, streaks and activity per month" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BenjaminGott/BenjaminGott/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/BenjaminGott/BenjaminGott/output/snake-light.svg" alt="Contribution graph eaten by a snake" width="100%" />
+  </picture>
+</p>
+
+<p align="center"><sub>Updated every day by a GitHub Action in this repository.</sub></p>
+
+---
+
 ## 🧭 Journey
 
 | When | What |
