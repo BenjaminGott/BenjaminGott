@@ -103,9 +103,9 @@ def render(s: dict, t: dict) -> str:
     w, h = 820, 210
     tiles = [
         (f"{s['commits']}", "commits"),
+        (f"{s['prs']}", "pull requests"),
         (f"{s['active_days']}", "active days"),
         (f"{s['longest']} d", "longest streak"),
-        (f"{s['current']} d", "current streak"),
     ]
     tile_svg = ""
     for i, (value, label) in enumerate(tiles):
