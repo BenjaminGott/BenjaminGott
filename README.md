@@ -26,44 +26,6 @@
 
 <table>
   <tr>
-    <td width="42%" valign="middle" align="center">
-      <a href="https://github.com/BenjaminGott/2048-AI"><img src="https://raw.githubusercontent.com/BenjaminGott/2048-AI/master/docs/demo.gif" width="100%" alt="The AI playing 2048 up to the 16384 tile" /></a>
-    </td>
-    <td width="58%" valign="middle">
-      <h3><a href="https://github.com/BenjaminGott/2048-AI">🎮 2048-AI</a></h3>
-      An agent that taught itself 2048 through <b>reinforcement learning</b> (TD learning on an n-tuple network, expectimax search), trained on 500k self-play games in ~35 min on a CPU.
-      <br /><br />
-      <b>Reaches 2048 in 100% of games, 8192 in 94%</b>, best game 224,852 points.
-      <br /><br />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-      <img src="https://img.shields.io/badge/Numba-00A3E0?style=flat-square&logo=numba&logoColor=white" />
-      <img src="https://img.shields.io/badge/Reinforcement%20Learning-4F8A63?style=flat-square" />
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="38%" valign="middle">
-      <h3><a href="https://github.com/BenjaminGott/Evolvarium">🧬 Evolvarium</a></h3>
-      Animals born with random brains evolve <b>fleeing, hunting, ambush and schooling</b> through <b>neuroevolution</b>, with no reward function.
-      <br /><br />
-      <b>Evolved rabbits get caught 16% of the time, vs 55% at generation 1.</b>
-      <br /><br />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-      <img src="https://img.shields.io/badge/Pygame-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Neuroevolution-4F8A63?style=flat-square" />
-    </td>
-    <td width="62%" valign="middle" align="center">
-      <a href="https://github.com/BenjaminGott/Evolvarium"><img src="https://raw.githubusercontent.com/BenjaminGott/Evolvarium/main/assets/hero.gif" width="100%" alt="Rabbits and foxes after 550 generations of neuroevolution" /></a>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
     <td>
       <h3><a href="https://github.com/BenjaminGott/Otto">🤖 Bipedarium</a></h3>
       A humanoid robot that learns to walk on its own, by falling. No motion is scripted and no human is imitated: <b>PPO with 1,024 robots in parallel</b> in MuJoCo, a 5-phase curriculum, and a reward shaped against every cheat it found (the crab, the skater, the dive).
@@ -77,6 +39,43 @@
       <img src="https://img.shields.io/badge/Stable--Baselines3%20(PPO)-4F8A63?style=flat-square" />
       <img src="https://img.shields.io/badge/MuJoCo-2F5D46?style=flat-square" />
       <img src="https://img.shields.io/badge/Gymnasium-6B7A4F?style=flat-square" />
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
+      <h3><a href="https://github.com/BenjaminGott/Evolvarium">🧬 Evolvarium</a></h3>
+      A predator-prey ecosystem driven by <b>neuroevolution</b>: animals are born with random brains and, with no reward function, evolve <b>fleeing, hunting, ambush and schooling</b>. Populations end up cycling on their own, like in ecology textbooks.
+      <br /><br />
+      <b>Evolved rabbits get caught 16% of the time, vs 55% at generation 1</b>, with 1,000+ animals simulated in real time.
+      <br /><br />
+      <a href="https://github.com/BenjaminGott/Evolvarium"><img src="assets/evolvarium.gif" width="100%" alt="Rabbits and foxes after 510 generations, with population cycles" /></a>
+      <br />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+      <img src="https://img.shields.io/badge/Pygame-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Neuroevolution-4F8A63?style=flat-square" />
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="34%" valign="middle" align="center">
+      <a href="https://github.com/BenjaminGott/2048-AI"><img src="https://raw.githubusercontent.com/BenjaminGott/2048-AI/master/docs/demo.gif" width="100%" alt="The AI playing 2048 up to the 16384 tile" /></a>
+    </td>
+    <td width="66%" valign="middle">
+      <h3><a href="https://github.com/BenjaminGott/2048-AI">🎮 2048-AI</a></h3>
+      An agent that taught itself 2048 through <b>reinforcement learning</b> (TD learning on an n-tuple network, expectimax search), trained on 500k self-play games in ~35 min on a CPU.
+      <br /><br />
+      <b>Reaches 2048 in 100% of games, 8192 in 94%.</b>
+      <br /><br />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+      <img src="https://img.shields.io/badge/Numba-00A3E0?style=flat-square&logo=numba&logoColor=white" />
+      <img src="https://img.shields.io/badge/Reinforcement%20Learning-4F8A63?style=flat-square" />
     </td>
   </tr>
 </table>
