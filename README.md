@@ -45,18 +45,18 @@
 
 <table>
   <tr>
-    <td width="45%" valign="middle">
+    <td width="38%" valign="middle">
       <h3><a href="https://github.com/BenjaminGott/Evolvarium">🧬 Evolvarium</a></h3>
-      A predator-prey ecosystem driven by <b>neuroevolution</b>: animals are born with random neural networks and, with no reward function, evolve <b>fleeing, hunting, ambush and schooling</b> over hundreds of generations.
+      Animals born with random brains evolve <b>fleeing, hunting, ambush and schooling</b> through <b>neuroevolution</b>, with no reward function.
       <br /><br />
-      <b>Evolved rabbits get caught 16% of the time vs 55% at generation 1</b>, and 1,000+ animals run in real time thanks to fully vectorised NumPy brains.
+      <b>Evolved rabbits get caught 16% of the time, vs 55% at generation 1.</b>
       <br /><br />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
       <img src="https://img.shields.io/badge/Pygame-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Neuroevolution-4F8A63?style=flat-square" />
     </td>
-    <td width="55%" valign="middle" align="center">
+    <td width="62%" valign="middle" align="center">
       <a href="https://github.com/BenjaminGott/Evolvarium"><img src="https://raw.githubusercontent.com/BenjaminGott/Evolvarium/main/assets/hero.gif" width="100%" alt="Rabbits and foxes after 550 generations of neuroevolution" /></a>
     </td>
   </tr>
