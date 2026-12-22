@@ -62,6 +62,25 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td>
+      <h3><a href="https://github.com/BenjaminGott/Otto">🤖 Bipedarium</a></h3>
+      A humanoid robot that learns to walk on its own, by falling. No motion is scripted and no human is imitated: <b>PPO with 1,024 robots in parallel</b> in MuJoCo, a 5-phase curriculum, and a reward shaped against every cheat it found (the crab, the skater, the dive).
+      <br /><br />
+      <b>From collapsing in half a second to walking 78 m in one minute</b>, 63 of 64 runs completed, and it takes a 150 N push without falling.
+      <br /><br />
+      <a href="https://github.com/BenjaminGott/Otto"><img src="https://raw.githubusercontent.com/BenjaminGott/Otto/main/medias/etapes.gif" width="100%" alt="Four stages of learning to walk, side by side" /></a>
+      <br />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+      <img src="https://img.shields.io/badge/Stable--Baselines3%20(PPO)-4F8A63?style=flat-square" />
+      <img src="https://img.shields.io/badge/MuJoCo-2F5D46?style=flat-square" />
+      <img src="https://img.shields.io/badge/Gymnasium-6B7A4F?style=flat-square" />
+    </td>
+  </tr>
+</table>
+
 ## 🛠️ Tech stack
 
 <p align="left">
