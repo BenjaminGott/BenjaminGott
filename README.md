@@ -26,10 +26,10 @@
 
 <table>
   <tr>
-    <td width="210" valign="middle">
-      <a href="https://github.com/BenjaminGott/2048-AI"><img src="https://raw.githubusercontent.com/BenjaminGott/2048-AI/master/docs/demo.gif" width="200" alt="The AI playing 2048 up to the 16384 tile" /></a>
+    <td width="42%" valign="middle" align="center">
+      <a href="https://github.com/BenjaminGott/2048-AI"><img src="https://raw.githubusercontent.com/BenjaminGott/2048-AI/master/docs/demo.gif" width="100%" alt="The AI playing 2048 up to the 16384 tile" /></a>
     </td>
-    <td valign="middle">
+    <td width="58%" valign="middle">
       <h3><a href="https://github.com/BenjaminGott/2048-AI">🎮 2048-AI</a></h3>
       An agent that taught itself 2048 through <b>reinforcement learning</b> (TD learning on an n-tuple network, expectimax search), trained on 500k self-play games in ~35 min on a CPU.
       <br /><br />
@@ -41,11 +41,11 @@
       <img src="https://img.shields.io/badge/Reinforcement%20Learning-4F8A63?style=flat-square" />
     </td>
   </tr>
+</table>
+
+<table>
   <tr>
-    <td width="210" valign="middle">
-      <a href="https://github.com/BenjaminGott/Evolvarium"><img src="https://raw.githubusercontent.com/BenjaminGott/Evolvarium/main/assets/hero.gif" width="200" alt="Rabbits and foxes after 550 generations of neuroevolution" /></a>
-    </td>
-    <td valign="middle">
+    <td width="45%" valign="middle">
       <h3><a href="https://github.com/BenjaminGott/Evolvarium">🧬 Evolvarium</a></h3>
       A predator-prey ecosystem driven by <b>neuroevolution</b>: animals are born with random neural networks and, with no reward function, evolve <b>fleeing, hunting, ambush and schooling</b> over hundreds of generations.
       <br /><br />
@@ -55,6 +55,9 @@
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
       <img src="https://img.shields.io/badge/Pygame-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Neuroevolution-4F8A63?style=flat-square" />
+    </td>
+    <td width="55%" valign="middle" align="center">
+      <a href="https://github.com/BenjaminGott/Evolvarium"><img src="https://raw.githubusercontent.com/BenjaminGott/Evolvarium/main/assets/hero.gif" width="100%" alt="Rabbits and foxes after 550 generations of neuroevolution" /></a>
     </td>
   </tr>
 </table>
