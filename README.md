@@ -41,6 +41,22 @@
       <img src="https://img.shields.io/badge/Reinforcement%20Learning-4F8A63?style=flat-square" />
     </td>
   </tr>
+  <tr>
+    <td width="210" valign="middle">
+      <a href="https://github.com/BenjaminGott/Evolvarium"><img src="https://raw.githubusercontent.com/BenjaminGott/Evolvarium/main/assets/hero.gif" width="200" alt="Rabbits and foxes after 550 generations of neuroevolution" /></a>
+    </td>
+    <td valign="middle">
+      <h3><a href="https://github.com/BenjaminGott/Evolvarium">🧬 Evolvarium</a></h3>
+      A predator-prey ecosystem driven by <b>neuroevolution</b>: animals are born with random neural networks and, with no reward function, evolve <b>fleeing, hunting, ambush and schooling</b> over hundreds of generations.
+      <br /><br />
+      <b>Evolved rabbits get caught 16% of the time vs 55% at generation 1</b>, and 1,000+ animals run in real time thanks to fully vectorised NumPy brains.
+      <br /><br />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+      <img src="https://img.shields.io/badge/Pygame-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Neuroevolution-4F8A63?style=flat-square" />
+    </td>
+  </tr>
 </table>
 
 ## 🛠️ Tech stack
