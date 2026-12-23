@@ -28,11 +28,11 @@
   <tr>
     <td>
       <h3><a href="https://github.com/BenjaminGott/Otto">🤖 Bipedarium</a></h3>
-      A humanoid robot that learns to walk on its own, by falling. No motion is scripted and no human is imitated: <b>PPO with 1,024 robots in parallel</b> in MuJoCo, a 5-phase curriculum, and a reward shaped against every cheat it found (the crab, the skater, the dive).
+      A humanoid robot that learns to walk on its own, by falling. No motion is scripted and no human is imitated: <b>PPO with 1,024 robots in parallel</b> in MuJoCo, 877 hours of simulated trials over a 12-phase curriculum, and rules added against every cheat it found (the crab, the skater, the dive).
       <br /><br />
-      <b>From collapsing in half a second to walking 78 m in one minute</b>, 63 of 64 runs completed, and it takes a 150 N push without falling.
+      <b>From collapsing in half a second to walking 74 m in one minute with supple knees</b>: 255 of 256 one-minute runs without a fall, and it shrugs off a 200 N push.
       <br /><br />
-      <a href="https://github.com/BenjaminGott/Otto"><img src="https://raw.githubusercontent.com/BenjaminGott/Otto/main/medias/etapes.gif" width="100%" alt="Four stages of learning to walk, side by side" /></a>
+      <a href="https://github.com/BenjaminGott/Otto"><img src="https://raw.githubusercontent.com/BenjaminGott/Otto/main/medias/etapes.gif?v=2026-12-23" width="100%" alt="Four stages of learning to walk, side by side" /></a>
       <br />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
