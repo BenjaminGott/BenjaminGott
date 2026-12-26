@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="210" viewBox="0 0 820 210" role="img" aria-label="1251 GitHub contributions in the last year">
+<defs><linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8a9a5b"/><stop offset="1" stop-color="#2f5d46"/></linearGradient></defs>
+<style>
+text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; }
+.big { font-size: 46px; font-weight: 700; fill: #2f5d46; }
+.sub { font-size: 14px; fill: #1f2328; font-weight: 600; }
+.v { font-size: 20px; font-weight: 700; fill: #1f2328; }
+.l, .m { font-size: 12px; fill: #59636e; }
+.c { font-size: 10px; fill: #59636e; }
+.h { font-size: 13px; font-weight: 600; fill: #1f2328; }
+.f { font-size: 11px; fill: #59636e; }
+.fade { opacity: 0; animation: in .6s ease forwards; }
+@keyframes in { to { opacity: 1; } }
+</style>
+<rect x="0.5" y="0.5" width="819" height="209" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<g class="fade">
+<text x="24" y="66" class="big">1251</text>
+<text x="24" y="90" class="sub">contributions in the last year</text>
+<text x="24" y="118" class="v">1169</text><text x="24" y="134" class="l">commits</text><text x="154" y="118" class="v">71</text><text x="154" y="134" class="l">pull requests</text><text x="24" y="162" class="v">78</text><text x="24" y="178" class="l">active days</text><text x="154" y="162" class="v">12 d</text><text x="154" y="178" class="l">longest streak</text>
+<line x1="300" y1="24" x2="300" y2="186" stroke="#d1d9e0"/>
+<text x="330" y="32" class="h">Activity per month, last 12 months</text>
+<text x="796" y="32" class="f" text-anchor="end">Best day: Dec 22 (193)</text>
+<rect x="330" y="160" width="30" height="4" rx="4" fill="url(#g)"><title>32 contributions</title></rect><text x="345.0" y="182" class="m" text-anchor="middle">J</text><text x="345.0" y="155" class="c" text-anchor="middle">32</text><rect x="369" y="161" width="30" height="3" rx="4" fill="url(#g)"><title>2 contributions</title></rect><text x="384.0" y="182" class="m" text-anchor="middle">F</text><text x="384.0" y="156" class="c" text-anchor="middle">2</text><rect x="408" y="161" width="30" height="3" rx="4" fill="url(#g)"><title>15 contributions</title></rect><text x="423.0" y="182" class="m" text-anchor="middle">M</text><text x="423.0" y="156" class="c" text-anchor="middle">15</text><rect x="447" y="161" width="30" height="3" rx="4" fill="url(#g)"><title>15 contributions</title></rect><text x="462.0" y="182" class="m" text-anchor="middle">A</text><text x="462.0" y="156" class="c" text-anchor="middle">15</text><rect x="486" y="161" width="30" height="3" rx="4" fill="url(#g)"><title>11 contributions</title></rect><text x="501.0" y="182" class="m" text-anchor="middle">M</text><text x="501.0" y="156" class="c" text-anchor="middle">11</text><rect x="525" y="158" width="30" height="6" rx="4" fill="url(#g)"><title>48 contributions</title></rect><text x="540.0" y="182" class="m" text-anchor="middle">J</text><text x="540.0" y="153" class="c" text-anchor="middle">48</text><rect x="564" y="161" width="30" height="3" rx="4" fill="url(#g)"><title>7 contributions</title></rect><text x="579.0" y="182" class="m" text-anchor="middle">J</text><text x="579.0" y="156" class="c" text-anchor="middle">7</text><rect x="603" y="161" width="30" height="3" rx="4" fill="url(#g)"><title>2 contributions</title></rect><text x="618.0" y="182" class="m" text-anchor="middle">A</text><text x="618.0" y="156" class="c" text-anchor="middle">2</text><rect x="642" y="156" width="30" height="8" rx="4" fill="url(#g)"><title>60 contributions</title></rect><text x="657.0" y="182" class="m" text-anchor="middle">S</text><text x="657.0" y="151" class="c" text-anchor="middle">60</text><rect x="681" y="155" width="30" height="9" rx="4" fill="url(#g)"><title>64 contributions</title></rect><text x="696.0" y="182" class="m" text-anchor="middle">O</text><text x="696.0" y="150" class="c" text-anchor="middle">64</text><rect x="720" y="148" width="30" height="16" rx="4" fill="url(#g)"><title>121 contributions</title></rect><text x="735.0" y="182" class="m" text-anchor="middle">N</text><text x="735.0" y="143" class="c" text-anchor="middle">121</text><rect x="759" y="46" width="30" height="118" rx="4" fill="url(#g)"><title>874 contributions</title></rect><text x="774.0" y="182" class="m" text-anchor="middle">D</text><text x="774.0" y="41" class="c" text-anchor="middle">874</text>
+</g>
+</svg>
